@@ -55,7 +55,7 @@
   	cursor: pointer;
 }
 
-.App .icon-button.disabled {
+.App .icon-button:disabled {
 	opacity: 0.3;
     pointer-events: none;
 }

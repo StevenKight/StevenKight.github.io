@@ -83,7 +83,7 @@ function Skills() {
             <button
                 type='button'
                 aria-label='Previous skills'
-                className={`icon-button ${currentSection <= 0 ? 'disabled' : ''}`}
+                className='icon-button'
                 disabled={currentSection <= 0}
                 onClick={scrollLeft}
             >
@@ -113,7 +113,7 @@ function Skills() {
             <button
                 type='button'
                 aria-label='Next skills'
-                className={`icon-button ${currentSection >= groups.length - 1 ? 'disabled' : ''}`}
+                className='icon-button'
                 disabled={currentSection >= groups.length - 1}
                 onClick={scrollRight}
             >
