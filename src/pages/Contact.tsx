@@ -1,3 +1,5 @@
+import { LINKS } from '../links';
+
 import './styles/Contact.css';
 
 function Contact() {
@@ -8,17 +10,17 @@ function Contact() {
             </p>
             <p className="contact-links">
                 Connect with me on{' '}
-                <a href="https://www.linkedin.com/in/steven-g-kight/" target="_blank" rel="noopener noreferrer">
+                <a href={LINKS.linkedin} target="_blank" rel="noopener noreferrer">
                     LinkedIn
                 </a>{' '}
                 or check out my work on{' '}
-                <a href="https://github.com/StevenKight" target="_blank" rel="noopener noreferrer">
+                <a href={LINKS.github} target="_blank" rel="noopener noreferrer">
                     GitHub
                 </a>.
             </p>
             <p className="contact-email">
                 Or shoot me an email at{' '}
-                <a href="mailto:sgk0711@gmail.com">sgk0711@gmail.com</a>.
+                <a href={`mailto:${LINKS.email}`}>{LINKS.email}</a>.
             </p>
         </div>
     );

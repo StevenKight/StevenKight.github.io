@@ -1,5 +1,7 @@
 import { TypeAnimation } from 'react-type-animation';
 
+import { LINKS } from '../links';
+
 import './styles/Home.css';
 
 const TITLES = [
@@ -36,16 +38,16 @@ function Home() {
                 </p>
 
                 <div className="buttons">
-                    <a href="https://github.com/StevenKight" target="_blank" rel="noopener noreferrer">
+                    <a href={LINKS.github} target="_blank" rel="noopener noreferrer">
                         GitHub
                     </a>
-                    <a href="https://www.linkedin.com/in/steven-g-kight/" target="_blank" rel="noopener noreferrer">
+                    <a href={LINKS.linkedin} target="_blank" rel="noopener noreferrer">
                         LinkedIn
                     </a>
-                    <a href="mailto:sgk0711@gmail.com">
+                    <a href={`mailto:${LINKS.email}`}>
                         Contact Me
                     </a>
-                    <a href="/assets/pdfs/Resume - Steven Kight.pdf" target="_blank" rel="noopener noreferrer">
+                    <a href={LINKS.resume} target="_blank" rel="noopener noreferrer">
                         View Resume
                     </a>
                 </div>
