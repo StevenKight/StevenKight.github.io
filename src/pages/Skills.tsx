@@ -100,11 +100,7 @@ function Skills() {
                                     const isLast = skill.title === 'And More';
                                     return (
                                         <div className={`skill-wrapper ${isLast ? 'always-show' : ''}`} key={skill.title}>
-                                            <SkillCard
-                                                img_path={skill.img_path}
-                                                title={skill.title}
-                                                ref_link={skill.ref_link}
-                                            />
+                                            <SkillCard {...skill} />
                                         </div>
                                     );
                                 })}
