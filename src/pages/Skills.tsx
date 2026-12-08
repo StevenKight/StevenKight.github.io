@@ -80,17 +80,20 @@ function Skills() {
 
     return (
         <div className='skills'>
-            <FontAwesomeIcon
+            <button
+                type='button'
+                aria-label='Previous skills'
                 className={`icon-button ${currentSection <= 0 ? 'disabled' : ''}`}
-                icon={faCircleChevronLeft}
-                size='2x'
+                disabled={currentSection <= 0}
                 onClick={scrollLeft}
-            />
+            >
+                <FontAwesomeIcon icon={faCircleChevronLeft} size='2x' />
+            </button>
 
             <div className='skills-container'>
                 <div className='skills-content' style={{ transform: `translateX(-${currentSection * 100}%)` }}>
                     {groups.map((group, index) => (
-                        <div className='skills-group' key={index}>
+                        <div className='skills-group' key={index} inert={index !== currentSection}>
                             <h2>{group}</h2>
                             <div className='skills-grid'>
                                 {SkillsList[group].map((skill) => {
@@ -111,12 +114,15 @@ function Skills() {
                 </div>
             </div>
 
-            <FontAwesomeIcon
+            <button
+                type='button'
+                aria-label='Next skills'
                 className={`icon-button ${currentSection >= groups.length - 1 ? 'disabled' : ''}`}
-                icon={faCircleChevronRight}
-                size='2x'
+                disabled={currentSection >= groups.length - 1}
                 onClick={scrollRight}
-            />
+            >
+                <FontAwesomeIcon icon={faCircleChevronRight} size='2x' />
+            </button>
         </div>
     );
 }

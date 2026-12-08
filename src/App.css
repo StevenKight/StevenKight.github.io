@@ -45,6 +45,10 @@
 }
 
 .App .icon-button {
+	background: none;
+	border: 0;
+	padding: 0;
+	color: inherit;
 	opacity: 1;
     pointer-events: all;
 	transition: 250ms ease-in-out;
