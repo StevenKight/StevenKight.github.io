@@ -5,7 +5,7 @@ import './styles/Footer.css';
 function Footer() {
     return (
         <div id='footer'>
-            <p>
+            <p suppressHydrationWarning>
                 Copyright &copy; {new Date().getFullYear()} Steven Kight. All rights reserved.
             </p>
             <SocialIcons />
