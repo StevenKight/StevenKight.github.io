@@ -1,14 +1,14 @@
 import SocialIcons from './SocialIcons';
 import ScrollLink from './ScrollLink';
-import useScrollPosition from '../hooks/useScrollPosition';
+import useIsScrolled from '../hooks/useIsScrolled';
 
 import './styles/NavBar.css';
 
 function NavBar() {
-    const scrollY = useScrollPosition();
+    const isScrolled = useIsScrolled();
 
     return (
-        <div className={`navbar ${scrollY > 0 ? 'border' : ''}`}>
+        <div className={`navbar ${isScrolled ? 'border' : ''}`}>
             <h2>Steven Kight</h2>
             <div id='pages'>
                 <ScrollLink title="Home" />
